@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 600px;
+    width: 800px;
+    border: 2px solid black;
+}
+
+.container > .box{
+    height: 70px;
+    width: 100px;
+    border: 2px solid red;
+}
+
+.container > #box1{
+    display: inline-block;
+}
+
+.container > #box2{
+    display: block;
+}
+
+.container > #box3{
+    display: inline-block;
+}
+
+.container > #box4{
+    display: inline;
+}
+
+.section{
+    width: 400px;
+    border: 2px solid black;
+    margin: 40px;
+    padding: 20px 40px;
+    background-color: yellow;
+    border-radius: 20px;
+    border: none;
+}
+
+.section > button{
+    display: block;
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background-color: red;
+    color: yellow;
+    border: none;
+    cursor: pointer;
+}
+
+.section > button:hover{
+    background-color: black;
+}
+
+.section > button:active{
+    background-color: blue;
+}

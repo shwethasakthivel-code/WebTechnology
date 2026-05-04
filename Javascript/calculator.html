@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator in js</title>
+</head>
+<body>
+    <div class="outer">
+<h1>Calculator</h1>
+<input type="text">
+<div class="inner">
+<div class="row">
+    <button onclick="clearScreen()">C</button>
+    <button onclick="remove()"><-</button>
+    <button onclick="takeNumbers('/')">/</button>
+    <button onclick="takeNumbers('*')">*</button>
+</div>
+
+<div class="row">
+    <button onclick="takeNumbers(7)">7</button>
+    <button onclick="takeNumbers(8)">8</button>
+    <button onclick="takeNumbers(9)">9</button>
+    <button onclick="takeNumbers('-')">-</button>
+</div>
+
+<div class="row">
+    <button onclick="takeNumbers(4)">4</button>
+    <button onclick="takeNumbers(5)">5</button>
+    <button onclick="takeNumbers(6)">6</button>
+    <button onclick="takeNumbers('+')">+</button>
+</div>
+
+<div class="row">
+    <button onclick="takeNumbers(1)">1</button>
+    <button onclick="takeNumbers(2)">2</button>
+    <button onclick="takeNumbers(3)">3</button>
+    <button onclick="takeNumbers('%')">%</button>
+</div>
+
+<div class="row">
+    <button onclick="takeNumbers(0)">0</button>
+    <button onclick="takeNumbers('00')">00</button>
+    <button onclick="takeNumbers('.')">.</button>
+    <button onclick="calculate()">=</button>
+</div>
+</div>
+    </div>
+    <script src="./calculator.js"></script>
+</body>
+</html>

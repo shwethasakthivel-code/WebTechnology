@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event in js</title>
+
+<style>
+    .card{
+        height: 200px;
+        width: 200px;
+        border: 2px solid black;
+    }
+
+    .card2{
+        height: 200px;
+        width: 200px;
+        background-color: yellow;
+    }
+
+    .card3 , .card4{
+        height: 200px;
+        width: 300px;
+        border: 3px solid violet;
+    }
+
+    .card5{
+        height: 200px;
+        width: 200px;
+        border: 2px solid wheat;
+    }
+</style>
+
+</head>
+<body>
+    <h1> event in js </h1>
+
+    <button onclick="display()">Click me</button>
+
+    <button ondblclick="display2()">Double click me</button>
+
+    <div class="card">
+
+    </div>
+
+    <button onclick="changecolor()">change color</button>
+
+    
+    <div class="card2" onmouseover="changecolor2" onmouseleave="cc()">
+        
+    </div>
+
+    <div class="card3" onclick="copytext()">
+        <h2>Hello how are you</h2>
+    </div>
+
+    <div class="card4" onclick="copytext()">
+        
+    </div>
+
+    <button id="btn">Event listener</button>
+
+    <div class="card5">
+
+    </div>
+
+    <button id="btn2">hi</button>
+
+    <form action="">
+        <label for="">Enter name</label>
+        <input type="text" id="username">
+
+        <label for="">Enter password</label>
+        <input type="text" id="userpass">
+
+        <button>Register</button>
+    </form>
+
+    <script src="./event.js"></script>
+</body>
+</html>

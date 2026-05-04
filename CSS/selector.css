@@ -1,0 +1,39 @@
+header{
+  height: 200px;
+  background-color: aqua;
+}
+
+main{
+    height: 350px;
+    background-color: bisque;
+}
+
+h1{
+    color: green;
+}
+
+/* ID SELECTOR */
+
+#topic{
+   color: red;
+}
+
+/* CLASS NAME SELECTOR */
+
+.para{
+    color: blue;
+    letter-spacing: 30px;
+    text-shadow: 10px;
+}
+
+/* UNIVERSAL SELECTOR */
+
+*{
+    font-style: italic;
+}
+
+/* GROUP SELECTOR */
+
+.para , #topic , h2{
+    text-decoration: underline;
+}

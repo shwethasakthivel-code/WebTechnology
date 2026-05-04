@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    background-color: antiquewhite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner{
+    border: 2px solid black;
+    width: min-content;
+    padding: 20px 40px;
+}
+
+.inner > p{
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: bold;
+}
+

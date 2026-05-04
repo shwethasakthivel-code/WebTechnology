@@ -1,0 +1,167 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.outer {
+  height: 200vh;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+
+  background-image: linear-gradient(to right, red, white, red, white);
+}
+
+.card1 {
+  height: 250px;
+  width: 350px;
+  border: 2px solid black;
+}
+
+.card1 > .box1 {
+  height: 100px;
+  width: 100px;
+  background-color: white;
+  animation: movingbox 2s ease-in infinite alternate;
+}
+
+.card2 {
+  height: 250px;
+  width: 350px;
+  border: 2px solid black;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  animation: rotateelement 5s linear infinite;
+}
+
+.card2 > .box2 {
+  height: 100px;
+  width: 100px;
+  border: 2px solid white;
+  animation: rotateelement 1s linear infinite;
+}
+
+@keyframes movingbox {
+  from {
+  }
+  to {
+    transform: translateX(250px);
+    border-radius: 50px;
+    color: white;
+  }
+}
+
+@keyframes rotateelement {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.card3 {
+  height: 250px;
+  width: 350px;
+  background-color: black;
+  border-radius: 50px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  /* animation: rotateelement 5s linear infinite; */
+}
+
+.card3 > .box3 {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  border-top: 2px solid white;
+  animation: rotateelement 3s linear infinite;
+}
+
+.card4 {
+  height: 250px;
+  width: 250px;
+  border-radius: 125px;
+  border: 2px solid white;
+  animation: rotateelement 5s linear infinite;
+}
+
+.card4 > .box4 {
+  height: 100px;
+  width: 100px;
+  border-radius: 50px;
+  border: 2px solid white;
+}
+
+.card5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  
+}
+
+.card5 > div{
+  height: 30px;
+  width: 30px;
+  border-radius: 15px;
+  /* background-color: blueviolet; */
+  animation: jump 2s infinite ease-in-out;
+  animation-fill-mode: both;
+}
+
+.card5 > .box5 {
+  /* height: 30px;
+  width: 30px;
+  border-radius: 15px; */
+  background-color: bisque;
+  animation-delay: 0s;
+ 
+}
+
+.card5 > .box6 {
+  /* height: 30px;
+  width: 30px;
+  border-radius: 15px; */
+  background-color: blue;
+  animation-delay: 0.4s;
+}
+
+.card5 > .box7 {
+  /* height: 30px;
+  width: 30px;
+  border-radius: 15px; */
+  background-color: brown;
+  animation-delay: 0.8s;
+}
+
+.card5 > .box8 {
+  /* height: 30px;
+  width: 30px;
+  border-radius: 15px; */
+  background-color: yellow;
+  animation-delay: 1.2s;
+}
+
+.card5 > .box9 {
+  /* height: 30px;
+  width: 30px;
+  border-radius: 15px; */
+  background-color: rosybrown;
+  animation-delay: 1.6s;
+} 
+
+@keyframes jump {
+  0%, 100%{
+    transform: translateY(0px);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+}
